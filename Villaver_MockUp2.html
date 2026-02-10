@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BeAdvices</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  background: #0b3c88;
+  color: white;
+  font-size: 13px;
+  padding: 6px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar-left span {
+  margin-right: 20px;
+}
+
+.topbar-right a {
+  color: white;
+  margin-left: 12px;
+  text-decoration: none;
+}
+
+.topbar-right a:hover {
+  color: #f5b400;
+}
+
+.navbar {
+  background: #08336f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 60px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #f5b400;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+}
+
+.menu ul li {
+  margin-left: 25px;
+}
+
+.menu ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(244,246,250,0.93), rgba(244,246,250,0.93)),
+    url("https://images.unsplash.com/photo-1523958203904-cdcb402031fd");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 60px 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  width: 48%;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  color: #0b3c88;
+  margin-bottom: 25px;
+}
+
+.hero-text span {
+  color: #f5b400;
+}
+
+.hero-text p {
+  color: #555;
+  margin-bottom: 30px;
+  max-width: 450px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.primary {
+  background: #0b3c88;
+  color: white;
+}
+
+.btn.secondary {
+  background: #1c6cd5;
+  color: white;
+  margin-left: 10px;
+}
+
+.hero-image img {
+  width: 520px;
+  border-radius: 6px;
+}
+
+.services {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 60px;
+  margin-top: -80px;
+  position: relative;
+  z-index: 2;
+}
+
+.card {
+  width: 32%;
+  height: 220px;
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  background-size: cover;
+  background-position: center;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 60, 136, 0.75);
+}
+
+.card-content {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  right: 25px;
+  color: white;
+  z-index: 2;
+}
+
+.card-content h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* card images */
+.card.innovate {
+  background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d");
+}
+
+.card.performance {
+  background-image: url("https://images.unsplash.com/photo-1507679799987-c73779587ccf");
+}
+
+.card.service {
+  background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c");
+}
+
+.about {
+  padding: 100px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-text {
+  width: 55%;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  color: #0b3c88;
+  margin-bottom: 25px;
+}
+
+.about-text p {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.about-image img {
+  width: 350px;
+  border-radius: 6px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+footer {
+  background: #0b3c88;
+  color: white;
+  padding: 40px 60px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #f5b400;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="topbar-left">
+    <span>📞+1 547 846 903</span>
+    <span>✉ info@beadvices.com</span>
+  </div>
+  <div class="topbar-right">
+    <span class="follow-text">Follow Us</span>
+    <a href="#" class="social fb">f</a>
+    <a href="#" class="social in">in</a>
+    <a href="#" class="social tw">t</a>
+    <a href="#" class="social gg">G</a>
+  </div>
+</div>
+<header class="navbar">
+  <div class="logo"><span>BE</span>ADVICES</div>
+  <nav class="menu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">News</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>THE <span>EXPERT</span> GROW<br>FINANCIAL ADVICE</h1>
+    <p>We provide trusted financial guidance to help individuals and businesses grow, succeed, and achieve long-term stability.</p>
+    <button class="btn primary">Get Started Now</button>
+    <button class="btn secondary">Learn More</button>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://lh3.googleusercontent.com/a/ACg8ocI4tAn5E5sE1PwHOLEMl7bRo2brpuHzQhVJ8G2I_4R1vHlOwVk=s288-c-no" alt="Advisor">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="card innovate">
+    <div class="card-content">
+      <h3>We Innovate</h3>
+      <p>We believe that specialization is the key element to success.</p>
+    </div>
+  </div>
+
+  <div class="card performance">
+    <div class="card-content">
+      <h3>Performance</h3>
+      <p>We believe that specialization is the key element to success.</p>
+    </div>
+  </div>
+
+  <div class="card service">
+    <div class="card-content">
+      <h3>A Full Service</h3>
+      <p>We believe that specialization is the key element to success.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="about-text">
+    <h2>We have 15 years experience & <br>We provide best solution for <br> grow your business</h2>
+    <p>
+  BeAdvices is a professional financial consulting firm with over 15 years of experience
+  helping individuals and businesses achieve financial stability and sustainable growth.
+  We work closely with our clients to understand their goals and deliver tailored financial
+  solutions that drive real results.
+</p>
+
+<p>
+  Our team of experienced advisors focuses on innovative strategies and performance-driven
+  solutions designed to maximize value and minimize risk. Through careful analysis and
+  strategic planning, we help our clients stay competitive in an increasingly complex
+  financial landscape.
+</p>
+
+<p>
+  With a strong commitment to long-term planning, transparency, and trust, BeAdvices ensures
+  sustainable success for every client we serve. In an ever-changing financial environment,
+  we remain a reliable partner dedicated to growth, stability, and confidence in every
+  financial decision.
+</p>
+
+  </div>
+
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1736939666660-d4c776e0532c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YnVzaW5lc3MlMjB3b21hbiUyMHdpdGhvdXQlMjBiYWNrZ3JvdW5kJTIwcGljfGVufDB8fDB8fHww">
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <p>© 2026 BeAdvices. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
